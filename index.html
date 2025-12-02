@@ -15,8 +15,8 @@
   <div class="controls" style="display: flex;
       align-items: center;
       gap: 20px;">
-    <label>Width: <input id="w" type="number" value="12" min="1" /></label>
-    <label>Height: <input id="h" type="number" value="32" min="1" /></label>
+    <label>Width: <input id="w" type="number" value="8" min="1" /></label>
+    <label>Height: <input id="h" type="number" value="16" min="1" /></label>
     <label>Tile Size: <input id="ts" type="number" value="128" min="1" /></label>
     <label>Flat top: <input id="f" type="checkbox" checked onclick="generate()" /></label>
     <button onclick="generate()">Generate</button>
@@ -29,7 +29,6 @@
     </p>
     <div id="palette">
     </div>
-    <p>Saving instructions: Generate the background, edit as you need, right click on the canvas, save image as.</p>
   </div>
   <canvas id="canvas" width="1024" height="1024"></canvas>
 
